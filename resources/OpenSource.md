@@ -8,7 +8,7 @@ comments: false
 
 这里按 Star 数量从高到低列出 [SummerSec](https://github.com/SummerSec) 名下公开、非 fork 的 GitHub 仓库。README 链接会同步为本站镜像页，原文中的相对图片会尽量本地化。
 
-> 数据生成时间：2026-12-13 04:33:42 UTC；共 30 个项目，累计 8,005 Stars。
+> 数据生成时间：2026-12-13 21:46:51 UTC；共 30 个项目，累计 8,006 Stars。
 
 <div class="open-source-table-wrap">
 <table class="open-source-table">
@@ -115,7 +115,7 @@ comments: false
     <td class="num">12</td>
     <td class="project"><a href="https://github.com/SummerSec/BlogPapers">BlogPapers</a></td>
     <td class="num">62</td>
-    <td>2026-12-12</td>
+    <td>2026-12-13</td>
     <td class="readme-links"><a href="./open-source/BlogPapers/README.html">README</a></td>
     <td>个人博客网站</td>
   </tr>
@@ -131,7 +131,7 @@ comments: false
     <td class="num">14</td>
     <td class="project"><a href="https://github.com/SummerSec/SummerSec">SummerSec</a></td>
     <td class="num">36</td>
-    <td>2026-12-12</td>
+    <td>2026-12-13</td>
     <td class="readme-links"><a href="./open-source/SummerSec/README.html">README</a></td>
     <td></td>
   </tr>
@@ -211,7 +211,7 @@ comments: false
     <td class="num">24</td>
     <td class="project"><a href="https://github.com/SummerSec/github-profile">github-profile</a></td>
     <td class="num">3</td>
-    <td>2026-12-12</td>
+    <td>2026-12-13</td>
     <td class="readme-links"><a href="./open-source/github-profile/README.html">README</a></td>
     <td></td>
   </tr>
@@ -225,6 +225,14 @@ comments: false
   </tr>
   <tr>
     <td class="num">26</td>
+    <td class="project"><a href="https://github.com/SummerSec/DeepSonar-Skills">DeepSonar-Skills</a></td>
+    <td class="num">2</td>
+    <td>2026-12-13</td>
+    <td class="readme-links"><a href="./open-source/DeepSonar-Skills/README.html">README</a></td>
+    <td>DeepFlowHunter security agent skills: vulnerability definitions + whitebox/blackbox plugins by vuln type (Critical/High report policy)</td>
+  </tr>
+  <tr>
+    <td class="num">27</td>
     <td class="project"><a href="https://github.com/SummerSec/semantic-linter">semantic-linter</a></td>
     <td class="num">2</td>
     <td>2026-08-15</td>
@@ -232,20 +240,12 @@ comments: false
     <td>一款面向 LLM 指令文件的插件和命令行工具，用于检测语义边界过宽的用词，并提供受保护的 Hook、项目级本地规则注入，以及针对 Skill、Prompt 和 Agent 的语义陷阱检查。</td>
   </tr>
   <tr>
-    <td class="num">27</td>
+    <td class="num">28</td>
     <td class="project"><a href="https://github.com/SummerSec/dsh-sec-toolkit">dsh-sec-toolkit</a></td>
     <td class="num">2</td>
     <td>2026-09-01</td>
     <td class="readme-links"><a href="./open-source/dsh-sec-toolkit/README.html">README</a></td>
     <td>通用白盒/黑盒/灰盒安全测试工具包：DeepSeek Harness 与 DeepSonar 技能</td>
-  </tr>
-  <tr>
-    <td class="num">28</td>
-    <td class="project"><a href="https://github.com/SummerSec/DeepSonar-Skills">DeepSonar-Skills</a></td>
-    <td class="num">1</td>
-    <td>2026-12-12</td>
-    <td class="readme-links"><a href="./open-source/DeepSonar-Skills/README.html">README</a></td>
-    <td>DeepFlowHunter security agent skills: vulnerability definitions + whitebox/blackbox plugins by vuln type (Critical/High report policy)</td>
   </tr>
   <tr>
     <td class="num">29</td>
