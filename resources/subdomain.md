@@ -38,7 +38,7 @@ tags:
 
 <!--CLOUDFLARE_DNS_SYNC_BEGIN-->
 
-> 以下由 `_scripts/fetch_cloudflare_subdomains.py` 根据 Cloudflare API 生成（共 **75** 条原始记录，**63** 个主机名）。TXT 等内容已截断。
+> 以下由 `_scripts/fetch_cloudflare_subdomains.py` 根据 Cloudflare API 生成（共 **76** 条原始记录，**64** 个主机名）。TXT 等内容已截断。
 
 | 主机名 | 类型 | 内容（节选） | Proxied |
 | ------ | ---- | ------------ | ------- |
@@ -87,7 +87,7 @@ tags:
 | [serverless-dns.sumsec.me](https://serverless-dns.sumsec.me/) | AAAA | AAAA: 100:: | 是 |
 | [shiro.sumsec.me](https://shiro.sumsec.me/) | CNAME | CNAME: summersec.github.io | 是 |
 | [sl.sumsec.me](https://sl.sumsec.me/) | AAAA | AAAA: 100:: | 是 |
-| [socks.sumsec.me](https://socks.sumsec.me/) | CNAME | CNAME: 8272eafa-d765-46ca-a43b-a39642558e8b.cfargotunn… | 是 |
+| [socks.sumsec.me](https://socks.sumsec.me/) | AAAA | AAAA: 100:: | 是 |
 | [spat.sumsec.me](https://spat.sumsec.me/) | CNAME | CNAME: summersec.github.io | 是 |
 | [steam.sumsec.me](https://steam.sumsec.me/) | CNAME | CNAME: summersec.github.io | 是 |
 | [sumpi.sumsec.me](https://sumpi.sumsec.me/) | CNAME | CNAME: 7d8277ef-c7e4-4d3d-bb96-81e072211c1d.cfargotunn… | 是 |
@@ -98,6 +98,7 @@ tags:
 | [sy.sumsec.me](https://sy.sumsec.me/) | CNAME | CNAME: summersec.github.io | 是 |
 | [tools.sumsec.me](https://tools.sumsec.me/) | CNAME | CNAME: cname.vercel-dns.com | 是 |
 | [tv.sumsec.me](https://tv.sumsec.me/) | CNAME | CNAME: cname.vercel-dns.com | 是 |
+| [ubu.sumsec.me](https://ubu.sumsec.me/) | AAAA | AAAA: 100:: | 是 |
 | [uvnc.sumsec.me](https://uvnc.sumsec.me/) | CNAME | CNAME: b5c0ffe9-340b-41ff-9de9-b391adb59334.cfargotunn… | 是 |
 | [vnc.sumsec.me](https://vnc.sumsec.me/) | CNAME | CNAME: c424a3e4-916b-4174-8d44-c9e59b54fbb5.cfargotunn… | 是 |
 | [vps.sumsec.me](https://vps.sumsec.me/) | A | A: 107.175.245.109 | 否 |
